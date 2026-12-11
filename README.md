@@ -68,7 +68,9 @@ and intelligent security insights.
 
 <br/>
 
-<img src="https://img.shields.io/badge/Repository-Coming_Soon-FF4ECD?style=for-the-badge"/>
+<a href="https://github.com/saaraxj/ai-devsecops-monitor">
+  <img src="https://img.shields.io/badge/View_Repository-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <hr width="55%" color="#9D4EDD"/>
 
